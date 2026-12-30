@@ -1523,3 +1523,16 @@ details[open]:not(.closing) .plus::after {
     font-size: 15px;
   }
 }
+
+/* Website credit link in the footer */
+.legal a {
+  display: inline-block;
+  padding: 0.35rem 0;
+  color: var(--champagne);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.legal a:hover {
+  color: #fff;
+}
