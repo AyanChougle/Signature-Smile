@@ -251,9 +251,9 @@ if (document.getElementById('booking-form')) {
     ];
     if (notes) details.push(`Additional note: ${notes}`);
     return [
-      'Hello Signature Smile Dental Clinic, I would like to request an appointment.',
+      'Hello, I would like to book a visit at Signature Smile.',
       details.join('\n'),
-      'Please confirm availability. I understand this request is not confirmed until the clinic replies.'
+      'Please let me know if this time is free.'
     ].join('\n\n');
   }
 
@@ -275,7 +275,7 @@ if (document.getElementById('booking-form')) {
     const popup = window.open(url, '_blank');
     if (popup) popup.opener = null;
     statusText.textContent = popup
-      ? 'Your message is ready in WhatsApp. Press send there to reach the clinic.'
-      : 'Your browser blocked the new tab. Use the link below to open WhatsApp.';
+      ? 'Almost done. Press send in WhatsApp.'
+      : 'WhatsApp did not open. Use the link below.';
   });
 }

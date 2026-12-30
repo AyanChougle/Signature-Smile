@@ -3,6 +3,7 @@ SIGNATURE SMILE DENTAL CLINIC - WEBSITE
 Files
 - index.html      Home page
 - privacy.html    Privacy page
+- terms-and-conditions.html, refund-cancellation.html   Policy pages
 - 404.html        "Page not found" page
 - .htaccess       Server security and caching (hidden file: upload it too)
 - styles.css      Colours, layout and movement (colours are at the top)
@@ -18,4 +19,4 @@ Common changes
 - Web address: the pages use https://signaturesmile-dental.in/ for search and link previews.
   Replace it in index.html and privacy.html if you publish at another address.
 
-Fonts: Marcellus and Figtree, SIL Open Font License (see assets/fonts).
+Fonts: Marcellus, Figtree and Alex Brush, SIL Open Font License (see assets/fonts).

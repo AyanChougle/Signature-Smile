@@ -12,6 +12,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Addresses from the previous website.
+  RewriteRule ^privacy-policy\.html$ /privacy.html [L,R=301]
+  RewriteRule ^services-pricing\.html$ /#treatments [L,R=301,NE]
+  RewriteRule ^contact\.html$ /#visit [L,R=301,NE]
 </IfModule>
 
 <FilesMatch "^(README.*|.*\.(md|log|bak|sql|zip))$">
